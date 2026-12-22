@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="TabViews/TabViews.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="TabViews.Sample/TabViews.Sample.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

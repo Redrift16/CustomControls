@@ -1,0 +1,7 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:local="using:TabViews">
+    <!-- Registers the type with XAML. Without it a MovableTab is taken for a plain ListViewItem.
+         The tab itself keeps the default TabViewItem style. -->
+    <Style TargetType="local:MovableTab"/>
+</ResourceDictionary>
